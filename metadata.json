@@ -1,0 +1,5 @@
+{
+  "name": "GrewPost의 원클릭 AI 포스팅 마스터",
+  "description": "An AI-powered application to automatically generate comprehensive blog posts, including content, images, and social media snippets, based on a user-provided topic and style.",
+  "requestFramePermissions": []
+}
